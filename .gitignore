@@ -1,0 +1,10 @@
+build/
+build-release/
+dist/
+out/
+*.user
+fixtures/**/*.bin
+fixtures/**/*.atd
+fixtures/**/*.csv
+fixtures/**/*.sha256
+!fixtures/**/README.md
